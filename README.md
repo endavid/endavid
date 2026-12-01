@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @endavid. I'm a graphics programmer.
 - 👀 I’m interested in Swift
-- 🌱 I’m currently learning Godot Engine
 - 🎮 I program indie games in my spare time.
 - 📫 Website: [endavid.com](http://endavid.com)
 
